@@ -1,8 +1,8 @@
 # 2027 行政校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的行政方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **121** 个，每天自动更新。
+最近 30 天企业官网新发布的行政方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **117** 个，每天自动更新。
 
-最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>121</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_campus">锦鲤求职 · 行政校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>117</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_campus">锦鲤求职 · 行政校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=campus&subcategory=%E8%A1%8C%E6%94%BF&from=github&intent=%E8%A1%8C%E6%94%BF%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_admin_campus">
@@ -30,15 +30,15 @@
 
 ## 目录
 
-- [企业党建](#企业党建)（47）
-- [行政专员/助理](#行政专员助理)（44）
-- [档案管理](#档案管理)（7）
+- [企业党建](#企业党建)（45）
+- [行政专员/助理](#行政专员助理)（42）
 - [文员](#文员)（7）
+- [档案管理](#档案管理)（7）
 - [经理助理](#经理助理)（4）
 - [后勤](#后勤)（3）
-- [行政经理/主管](#行政经理主管)（2）
 - [前台](#前台)（1）
-- [其他](#其他)（6）
+- [行政经理/主管](#行政经理主管)（1）
+- [其他](#其他)（7）
 
 ## 企业党建
 
@@ -49,7 +49,6 @@
 | **厦门中远海运集装箱运输** | **[综合管理岗（党群工作/行政工作方向）](https://jinliqiuzhi.com/jobs/1225385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 厦门 | 2026-12-25 | — |
 | **中国轻工业联合会** | **[党建人事部组织宣传处工作人员](https://jinliqiuzhi.com/jobs/1224718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-12-24 | — |
 | **上海市检验检测认证** | **[监督审理岗](https://jinliqiuzhi.com/jobs/1221718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 上海 | 2026-12-23 | — |
-| **中国核动力研究设计院第四研究所** | **[核动力院（四所）-党务管理岗(J31772)](https://jinliqiuzhi.com/jobs/1222869.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 成都 | 2026-12-23 | — |
 | **北京建筑机械化研究院** | **[党群综合岗](https://jinliqiuzhi.com/jobs/1221605.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 廊坊 | 2026-12-23 | — |
 | **上海南华国际物流** | **[党务](https://jinliqiuzhi.com/jobs/1221572.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 上海 | 2026-12-23 | — |
 | **中色矿用助剂化工** | **[综合管理部-纪检监督](https://jinliqiuzhi.com/jobs/1217610.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 铁岭 | 2026-12-21 | — |
@@ -86,16 +85,17 @@
 | **广州产业投资控股集团** | **[纪检监察岗](https://jinliqiuzhi.com/jobs/1192763.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 广州 | 2026-12-04 | — |
 | **上汽大通** | **[党群干事（27届应届生）](https://jinliqiuzhi.com/jobs/1191078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 南京 | 2026-12-02 | — |
 | **北电数智** | **[党群工作岗](https://jinliqiuzhi.com/jobs/1186204.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 北京 | 2026-12-02 | — |
+| **东方航空技术** | **[【27年度招聘】纪检监察（东航技术）](https://jinliqiuzhi.com/jobs/1188939.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | — | 2026-12-02 | — |
 | **中核海洋核动力发展** | **[党建宣传管理（2027届校园招聘）](https://jinliqiuzhi.com/jobs/1186774.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 上海 | 2026-12-01 | — |
 | **核工业理化工程研究院** | **[核理化院-纪检巡察岗(J31676)](https://jinliqiuzhi.com/jobs/1186778.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 天津 | 2026-12-01 | — |
 | **中国重汽集团成都王牌商用车** | **[党群管理岗（成都王牌）](https://jinliqiuzhi.com/jobs/1190213.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 成都 | 2026-12-01 | — |
-| **哈尔滨电机厂** | **[基层党建岗位（镇江公司）](https://jinliqiuzhi.com/jobs/1183023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 镇江 | 2026-11-30 | — |
-| ↳ | **[基层党建岗位（镇江公司）](https://jinliqiuzhi.com/jobs/1183013.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E4%BC%81%E4%B8%9A%E5%85%9A%E5%BB%BA)** | 镇江 | 2026-11-30 | — |
 
 ## 行政专员/助理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **浙江三狮南方新材料** | **[行政人力管培生（27届本科及以上）(J10987)](https://jinliqiuzhi.com/jobs/1229637.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-29 | — |
+| ↳ | **[行政人力管培生（27届本科及以上）(J10987)](https://jinliqiuzhi.com/jobs/1229247.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-29 | — |
 | **中外运集装箱运输** | **[行政管理(J10346)](https://jinliqiuzhi.com/jobs/1228590.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 天津 | 2026-12-28 | — |
 | **江西铜业集团** | **[综合统计](https://jinliqiuzhi.com/jobs/1226471.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 南昌 | 2026-12-25 | — |
 | **上海中远海运资讯科技** | **[工会业务岗](https://jinliqiuzhi.com/jobs/1225399.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-25 | — |
@@ -136,10 +136,18 @@
 | **中国东航** | **[【27年度秋招】保密管理（公共事务中心）](https://jinliqiuzhi.com/jobs/1188933.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-03 | — |
 | **北电数智** | **[督办协调岗](https://jinliqiuzhi.com/jobs/1186206.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-02 | — |
 | **核工业理化工程研究院** | **[核理化院-科技秘书岗(J31673)](https://jinliqiuzhi.com/jobs/1186781.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 天津 | 2026-12-01 | — |
-| **人保财险上海分公司** | **[人保财险-上海分公司-综合类-综合岗/业管岗-2027届校招(J78245)](https://jinliqiuzhi.com/jobs/1183306.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-01 | — |
-| **浙江三狮南方新材料** | **[行政人事管培生](https://jinliqiuzhi.com/jobs/1183192.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 杭州 | 2026-11-30 | — |
-| **锦州新时代集装箱码头** | **[行政人事部企业管理岗](https://jinliqiuzhi.com/jobs/1182428.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 锦州 | 2026-11-30 | — |
-| **浙江三狮南方新材料** | **[行政人事管培生](https://jinliqiuzhi.com/jobs/1182353.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 杭州 | 2026-11-30 | — |
+
+## 文员
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **中建数字科技** | **[中建数科2027届综合事务岗](https://jinliqiuzhi.com/jobs/1229445.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 北京 | 2026-12-29 | — |
+| **云锡新材料** | **[综合文秘](https://jinliqiuzhi.com/jobs/1221930.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 东营 | 2026-12-23 | — |
+| **中色矿用助剂化工** | **[综合管理部-文秘文书](https://jinliqiuzhi.com/jobs/1217611.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 铁岭 | 2026-12-21 | — |
+| ↳ | **[综合管理部-文秘文书](https://jinliqiuzhi.com/jobs/1217506.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 铁岭 | 2026-12-21 | — |
+| **国电投绿能国际** | **[综合管理岗](https://jinliqiuzhi.com/jobs/1220018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 北京 | 2026-12-21 | — |
+| **山西新华防化装备研究院** | **[管理岗（文秘）](https://jinliqiuzhi.com/jobs/1200861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 太原 | 2026-12-09 | — |
+| **中国旅游集团** | **[行政文秘](https://jinliqiuzhi.com/jobs/1189034.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 中卫 | 2026-12-02 | — |
 
 ## 档案管理
 
@@ -152,18 +160,6 @@
 | **中远海运** | **[档案管理岗](https://jinliqiuzhi.com/jobs/1217273.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 广州 | 2026-12-21 | — |
 | **人保寿险-安徽省分公司** | **[人保寿险-安徽省分公司-淮北综合部-印章档案与声誉风险管理岗-2027届校招(J78734)](https://jinliqiuzhi.com/jobs/1208265.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 淮北 | 2026-12-14 | — |
 | **云南锡业锡化工材料** | **[档案管理](https://jinliqiuzhi.com/jobs/1197185.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%A1%A3%E6%A1%88%E7%AE%A1%E7%90%86)** | 红河哈尼族彝族自治州 | 2026-12-08 | — |
-
-## 文员
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **云锡新材料** | **[综合文秘](https://jinliqiuzhi.com/jobs/1221930.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 东营 | 2026-12-23 | — |
-| **中色矿用助剂化工** | **[综合管理部-文秘文书](https://jinliqiuzhi.com/jobs/1217611.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 铁岭 | 2026-12-21 | — |
-| ↳ | **[综合管理部-文秘文书](https://jinliqiuzhi.com/jobs/1217506.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 铁岭 | 2026-12-21 | — |
-| **国电投绿能国际** | **[综合管理岗](https://jinliqiuzhi.com/jobs/1220018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 北京 | 2026-12-21 | — |
-| **山西新华防化装备研究院** | **[管理岗（文秘）](https://jinliqiuzhi.com/jobs/1200861.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 太原 | 2026-12-09 | — |
-| **中国旅游集团** | **[行政文秘](https://jinliqiuzhi.com/jobs/1189034.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 中卫 | 2026-12-02 | — |
-| **山东中建城市发展** | **[山东中建城市发展有限公司-政言文字岗](https://jinliqiuzhi.com/jobs/1185830.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E6%96%87%E5%91%98)** | 济南、上海、成都 | 2026-12-01 | — |
 
 ## 经理助理
 
@@ -182,23 +178,23 @@
 | **航天万源实业** | **[基地保障岗](https://jinliqiuzhi.com/jobs/1195753.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E5%90%8E%E5%8B%A4)** | 北京 | 2026-12-07 | — |
 | **上海远洋运输** | **[船员后勤保障岗](https://jinliqiuzhi.com/jobs/1194298.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E5%90%8E%E5%8B%A4)** | 上海 | 2026-12-07 | — |
 
-## 行政经理/主管
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **华润** | **[总部-综合事务高级经理](https://jinliqiuzhi.com/jobs/1196540.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 深圳 | 2026-12-08 | — |
-| **上海航天技术研究院** | **[主管](https://jinliqiuzhi.com/jobs/1183577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 上海 | 2026-11-30 | — |
-
 ## 前台
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
 | **西部保险经纪** | **[行政前台](https://jinliqiuzhi.com/jobs/1205442.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E5%89%8D%E5%8F%B0)** | 西安 | 2026-12-11 | — |
 
+## 行政经理/主管
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **华润** | **[总部-综合事务高级经理](https://jinliqiuzhi.com/jobs/1196540.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=%E8%A1%8C%E6%94%BF%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1)** | 深圳 | 2026-12-08 | — |
+
 ## 其他
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **杭州天扬机械** | **[总务管理](https://jinliqiuzhi.com/jobs/1230384.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=other)** | 杭州 | 2026-12-29 | — |
 | **广东中远海运重工** | **[通用管理岗](https://jinliqiuzhi.com/jobs/1217296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=other)** | 东莞 | 2026-12-21 | — |
 | **国家电投集团陕西电力** | **[综合管理（含综合管理、法律合规管理、物流采购等岗位）](https://jinliqiuzhi.com/jobs/1206803.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=other)** | — | 2026-12-14 | — |
 | **温州港集团** | **[行政管理](https://jinliqiuzhi.com/jobs/1205322.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_admin_campus&utm_content=other)** | 温州 | 2026-12-11 | — |
